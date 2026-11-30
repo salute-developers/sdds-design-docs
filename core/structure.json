@@ -1,0 +1,73 @@
+{
+  "schemaVersion": "1.0",
+  "navigation": [
+    {
+      "title": "Документация SDDS",
+      "path": "README.md"
+    },
+    {
+      "title": "Согласованные гайдлайны",
+      "items": [
+        {
+          "title": "Introducing SDDS",
+          "path": "introducing.md"
+        },
+        {
+          "title": "Glossary",
+          "path": "glossary.md"
+        },
+        {
+          "title": "States",
+          "path": "states.md"
+        },
+        {
+          "title": "Themes & Tokens",
+          "path": "theming.md"
+        },
+        {
+          "title": "Properties Vocabulary",
+          "path": "props-vocabulary.md"
+        },
+        {
+          "title": "Component Library",
+          "path": "components.md"
+        },
+        {
+          "title": "Sizes",
+          "path": "sizes.md"
+        },
+        {
+          "title": "Corner Radius",
+          "path": "corner-radius.md"
+        },
+        {
+          "title": "Accessibility",
+          "path": "accessibility.md"
+        }
+      ]
+    },
+    {
+      "title": "Материалы на сверке с Figma",
+      "items": [
+        {
+          "title": "TextField 2.0",
+          "path": "review/text-field.md",
+          "subjects": [
+            "components.text-field"
+          ]
+        },
+        {
+          "title": "Button 2.0",
+          "path": "review/button.md",
+          "subjects": [
+            "components.button"
+          ]
+        },
+        {
+          "title": "Правила сборки компонентов 2.0",
+          "path": "review/component-rules.md"
+        }
+      ]
+    }
+  ]
+}
